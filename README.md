@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Nic
 
-<!--
-**pinhenic/Pinhenic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Engineer and Data Analyst based in Houston, Texas.
 
-Here are some ideas to get you started:
+I’m currently strengthening my skills as a Python programmer while expanding my knowledge of data analysis tools and technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Python  
+- pandas  
+- SQL  
+- Git/GitHub  
+- Tableau  
+
+## Goals
+- Build 20+ portfolio projects  
+- Strengthen backend and data analytics skills  
+- Grow into a software engineering role  
+
+## Contact
+📫 Email: pinhenic@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/nicholas-pinheiro-03420a1a1
+
+
+
